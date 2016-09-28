@@ -1,5 +1,6 @@
 Trifolia uses the Web.config file for configuration. Almost all configurable values are stored in the <appSettings> section of the Web.config, and can be overridden for custom/multiple environments/installations using a file called appSettings.user.config. The existance of the appSettings.user.config file overrides any values in the <appSettings> section of the Web.config. Here is a listing of the <appSettings> configuration values, and a short description of what they are intended for:
 
+* DatabaseConnectionString: The connection string to use for database connections. This is used instead of the <connectionStrings> section of the Web.config so that appSettings.user.config can override the connection string for different environments.
 * DefaultBaseUrl: The URL that the application is intended to be deployed to. This is used by parts of the application that may not have access to the IIS hosting environment information.
 * CardinalityZeroToOne: Default text to be used when generating narrative for a constraint that has a cardinality of 0..1
 * CardinalityOneToOne: Default text to be used when generating narrative for a constraint that has a cardinality of 1..1
@@ -25,3 +26,8 @@ Trifolia uses the Web.config file for configuration. Almost all configurable val
 * MailPassword
 * MailFromAddress
 * MailPort
+* OAuth2AuthorizationEndpoint: The OAuth2 identity provider's authorization endpoint.
+* OAuth2TokenEndpoint: The OAuth2 identity provider's token endpoint.
+* OAuth2UserInfoEndpoint: An openid compliant userinfo endpoint that responds with information about the logged-in user.
+* OAuth2ClientIdentifier: The OAuth2 client identitifer for the Trifolia application.
+* OAuth2ClientSecret: The OAuth2 client secret for the Trifolia application.
