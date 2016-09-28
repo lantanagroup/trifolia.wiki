@@ -1,44 +1,53 @@
 ## NuGet Dependencies
-| Package Name | Version | Description |
-| ------------ | ------- | ----------- |
-| AjaxControlToolkit |  4.1.60623 | The Ajax Control Toolkit contains a rich set of controls that you can use to build highly responsive and interactive Ajax-enabled ... |
-| CommonServiceLocator | 1.0 | The Common Service Locator library contains a shared interface for service location which application and framework developers can... |
-| DocumentFormat.OpenXml | 1.0 | Microsoft OpenXML SDK 2.0 |
-| DotNetOpenAuth.AspNet | 4.0.3.12153 |  Enables web site visitors to log into an ASP.NET web application via popular identity providers,... |
-| DotNetOpenAuth.Core | 4.0.3.12153 |  This package contains shared code for other NuGet packages, and contains no public API in and of itself. |   
-| DotNetOpenAuth.OAuth.Consumer | 4.0.3.12153 |  Improve usability, reliability, conversion rates and security simultaneously by simply asking the user for permission to access th... |
-| DotNetOpenAuth.OAuth.Core | 4.0.3.12153 |  This package contains shared code for other NuGet packages, and contains no public API in and of itself. |   
-| DotNetOpenAuth.OpenId.Core | 4.0.3.12153 |  This package contains shared code for other NuGet packages, and contains no public API in and of itself. |  
-| DotNetOpenAuth.OpenId.Relyi... | 4.0.3.12153 |  Increase conversion rates to your web site by lowering the bar to create an account with your site,... |     
-| DotNetZip | 1.9.1.8 | DotNetZip is an easy-to-use, FAST, FREE class library and toolset for manipulating zip files or folders. |
-| EnterpriseLibrary.Caching | 5.0.505.0 | The Enterprise Library Caching Application Block lets developers incorporate a local in-memory or persistent cache in their applic... |
-| EnterpriseLibrary.Common | 5.0.505.0 | The Enterprise Library Common assembly contains elements that are shared among multiple application blocks. By supplying a set of ... |
-| EntityFramework | 5.0.0 | Entity Framework is Microsoft's recommended data access technology for new applications. |
-| EntityFramework | 6.1.3 | Entity Framework is Microsoft's recommended data access technology for new applications. |
-| Hl7.Fhir | 0.11.5 | Core .NET support for working with HL7 FHIR. Supports FHIR DSTU1 (0.0.83). |
-| Hl7.Fhir.DSTU2 | 0.90.2 | Core .NET support for working with HL7 FHIR. Supports FHIR DSTU2 (1.0). |
-| Hl7.Fhir.Specification | 0.11.5 | .NET additional support for working with HL7 FHIR. Supports FHIR DSTU1 (0.0.83). |
-| Hl7.Fhir.Specification.DSTU2 | 0.90.2 | .NET additional support for working with HL7 FHIR. Supports FHIR DSTU2 (1.0). |
-| knockout.viewmodel | 2.0.3 | The knockout viewmodel plugin  allows you create complex observable viewmodels easily and with more structure and control than eve... |
-| knockoutjs | 2.2.1 | A JavaScript MVVM library to help you create rich, dynamic user interfaces with clean maintainable code |
-| log4net | 2.0.0 | log4net is a tool to help the programmer output log statements to a variety of output targets. In case of problems with an applica... |
-| Microsoft.AspNet.Mvc | 4.0.20710.0 | This package contains the runtime assemblies for ASP.NET MVC. ASP.NET MVC gives you a powerful, patterns-based way to build dynami... |
-| Microsoft.AspNet.Web.Optimi... | 1.0.0 | ASP.NET Optimization introduces a way to bundle and optimize css/js files. |
-| Microsoft.AspNet.WebApi | 5.0.0 | This package contains everything you need to host ASP.NET Web API on IIS. ASP.NET Web API is a framework that makes it easy to bui... |
-| Microsoft.AspNet.WebApi.Client | 5.2.3 | This package adds support for formatting and content negotiation to System.Net.Http. It includes support for JSON, XML, and form U... |
-| Microsoft.AspNet.WebApi.Core | 5.0.0 | This package contains the core runtime assemblies for ASP.NET Web API. This package is used by hosts of the ASP.NET Web API runtim... |
-| Microsoft.AspNet.WebApi.Mes... | 1.3.0 | Module for ASP.NET Web API that enables GZip and Deflate support for incoming and outgoing requests. ... |
-| Microsoft.AspNet.WebApi.Web... | 5.0.0 | This package contains everything you need to host ASP.NET Web API on IIS. ASP.NET Web API is a framework that makes it easy to bui... |
-| Microsoft.Bcl | 1.1.9 | This packages enables projects targeting down-level platforms to use some of the types added in later versions including:... |
-| Microsoft.Bcl.Build | 1.0.14 | This package provides build infrastructure components so that projects referencing specific Microsoft packages can successfully bu... |
-| Microsoft.Bcl.Compression | 3.9.85 | This package allows projects targeting Windows Phone Silverlight 8 directly or using portable class libraries to use the same ZipA... |
-| Microsoft.Net.Http | 2.2.28 | This package includes HttpClient for sending requests over HTTP, as well as HttpRequestMessage and HttpResponseMessage for process... |
-| Moq | 4.0.10827 | The simplest mocking library for .NET 3.5/4.0 and Silverlight with deep C# 3.0 integration. |
-| Newtonsoft.Json | 6.0.7 | Json.NET is a popular high-performance JSON framework for .NET |
-| p3-sharpcompress | 0.10.5.2 | SharpCompress is a compression library for .NET/Mono/Silverlight/WP7, WP8, WP8.1/WindowsStore that can unrar, decompress 7zip, zip... |
-| recaptcha | 1.0.5.0 | reCAPTCHA is a free CAPTCHA service that helps to digitize books, newspapers and old time radio shows. |
-| RhinoMocks |  3.6.1 | Rhino Mocks is using Castle Dynamic Proxy (http://www.castleproject.org/dynamicproxy/index.html) to handle proxying the types it n... |
-| Saxon-HE | 9.4.0.6 | Saxon-HE (home edition) is an open source product that provides implementations of XSLT 2.0, XQuery 1.0, and XPath 2.0 at the basi... |
-| Unity | 2.1.505.2 | The Unity Application Block (Unity) is a lightweight extensible dependency injection container with support for constructor, prope... |
-| Unity.Interception | 2.1.505.2 | Unity interception enables you to effectively capture calls to objects and add additional functionality to the target object. Inte... |
-| WebGrease | 1.1.0 | Web Grease is a suite of tools for optimizing javascript, css files and images. |
+| Id | Versions | Description | 
+|:-- |:-------- |:----------- | 
+| Newtonsoft.Json | {9.0.1} | Json.NET is a popular high-performance JSON framework for .NET | 
+| EntityFramework | {6.1.3} | Entity Framework is Microsoft's recommended data access technology for new applications. | 
+| NUnit | {3.4.1} | NUnit is a unit-testing framework for all .Net languages with a strong TDD focus. | 
+| jQuery | {3.1.1} | jQuery is a new kind of JavaScript Library.... | 
+| bootstrap | {3.3.7} | Bootstrap framework in CSS. Includes fonts and JavaScript | 
+| AutoMapper | {5.1.1} | A convention-based object-object mapper | 
+| Microsoft.AspNet.Mvc | {5.2.3} | This package contains the runtime assemblies for ASP.NET MVC. | 
+| log4net | {2.0.5} | The Apache log4net library is a tool to help the programmer output log statements to a variety of output targets. | 
+| angularjs | {1.5.8} | AngularJS. HTML enhanced for web apps! | 
+| NUnit.Runners | {3.4.1} | Console runner for version 3.0 of the NUnit unit-testing framework. | 
+| NLog | {4.3.9} | NLog - Advanced .NET and Silverlight Logging | 
+| Moq | {4.5.22} | Moq is the most popular and friendly mocking framework for .NET | 
+| Microsoft.AspNet.WebApi | {5.2.3} | This package contains everything you need to host ASP.NET Web API on IIS. | 
+| Redis-64 | {3.0.503} | A porting of Redis on Windows 64-bit. |
+| asprise-ocr-api | {15.3.1} | The most downloaded OCR component on NuGet, Asprise OCR SDK offers a royalty free API library for extracting text and reading barcodes from scann...
+| jQuery.UI.Combined | {1.12.1} | The full jQuery UI library as a single combined file. Includes the base theme. | 
+| Microsoft.Net.Http | {2.2.29} | This package provides a programming interface for modern HTTP/REST based applications. | 
+| AngularJS.Core | {1.5.8} | AngularJS. HTML enhanced for web apps!... | 
+| jQuery.Validation | {1.15.1} | This jQuery plugin makes simple clientside form validation trivial, while offering lots of option for customization. That makes a good choice if ...
+| Microsoft.AspNet.Web.Optimization | {1.1.3} | ASP.NET Optimization introduces a way to bundle and optimize CSS and JavaScript files. | 
+| Selenium.WebDriver | {2.53.1} | .NET bindings for the Selenium WebDriver API | 
+| Microsoft.AspNet.WebApi.Client | {5.2.3} | This package adds support for formatting and content negotiation to System.Net.Http. | 
+| Microsoft.Owin.Host.SystemWeb | {3.0.1} | OWIN server that enables OWIN-based applications to run on IIS using the ASP.NET request pipeline. | 
+| Microsoft.AspNet.WebPages | {3.2.3} | This package contains core runtime assemblies shared between ASP.NET MVC and ASP.NET Web Pages. | 
+| HtmlAgilityPack | {1.4.9.5} | This is an agile HTML parser that builds a read/write DOM and supports plain XPATH or XSLT (you actually don't HAVE to understand XPATH nor XSLT ... |
+| Microsoft.CSharp | {4.0.0} | Provides support for compilation and code generation, including dynamic, using the C# language.... | 
+| Microsoft.NETCore | {5.0.0} | Provides a set of packages that can be used when building portable libraries on .NETCore based platforms. | 
+| Microsoft.NETCore.Platforms | {1.0.0} | Provides runtime information required to resolve target framework, platform, and runtime specific implementations of .NETCore packages. | 
+| Microsoft.NETCore.Portable.Compatibility | {1.0.0} | Enables compatiblity with portable libraries targeting previous .NET releases like .NET Framework 4.0 and Silverlight.... | 
+| Microsoft.NETCore.Runtime | {1.0.1} | The .NET Core runtime. \r\n TFS ID: 1577511, GitHub SHA: https://github.com/dotnet/corefx/tree/dacca1618c0dbb266945d42e58b9584e7c72126c | 
+| Microsoft.NETCore.Runtime.CoreCLR | {1.0.1} | The .NET Core runtime, called CoreCLR, and the base library, called mscorlib. It includes the garbage collector, JIT compiler, base .NET data typ...
+| Microsoft.NETCore.Runtime.CoreCLR-arm | {1.0.0} | The .NET Core runtime, called CoreCLR, and the base library, called mscorlib. It includes the garbage collector, JIT compiler, base .NET data typ...
+| Microsoft.NETCore.Runtime.CoreCLR-x64 | {1.0.0} | The .NET Core runtime, called CoreCLR, and the base library, called mscorlib. It includes the garbage collector, JIT compiler, base .NET data typ...
+| Microsoft.NETCore.Runtime.CoreCLR-x86 | {1.0.0} | The .NET Core runtime, called CoreCLR, and the base library, called mscorlib. It includes the garbage collector, JIT compiler, base .NET data typ...
+| Microsoft.NETCore.Runtime.Native | {1.0.1} | Support libraries for the .NET Core runtime used by .NETNative. \r\n TFS ID: 1577511, GitHub SHA: https://github.com/dotnet/corefx/tree/dacca1618...
+| Microsoft.NETCore.Targets | {1.0.0} | Provides supporting infrastructure for portable projects: support identifiers that define framework and runtime for support targets and packages ...
+| Microsoft.NETCore.Targets.DNXCore | {4.9.0} | Ensures a minimum set of package versions when building DNXCore applications and portable libraries. | 
+| Microsoft.NETCore.Targets.NETFramework | {4.6.0} | Ensures a minimum set of package versions when building .NET Framework applications and portable libraries. | 
+| Microsoft.NETCore.Targets.UniversalWindowsPlatform | {5.0.0} | Ensures a minimum set of package versions when building Universal Windows Platform applications and portable libraries. | 
+| Microsoft.NETCore.UniversalWindowsPlatform | {5.1.0} | Provides a set of packages that can be used when building Universal Windows applications on .NETCore. \r\n TFS ID: 1577511, GitHub SHA: https://g...
+| Microsoft.NETCore.Windows.ApiSets-x64 | {1.0.0} | Windows API set dlls for use in operating systems that do not include them. | 
+| Microsoft.NETCore.Windows.ApiSets-x86 | {1.0.0} | Windows API set dlls for use in operating systems that do not include them. | 
+| Microsoft.VisualBasic | {10.0.0} | Provides types that support the Visual Basic runtime... | 
+| Microsoft.Win32.Primitives | {4.0.0} | Provides common types for Win32-based libraries.... | 
+| runtime.any.System.Private.DataContractSerialization | {4.1.0} | Internal implementation package not meant for direct consumption. | Please do not reference directly. Internal implementation package not mea... |
+| runtime.aot.System.Private.DataContractSerialization | {4.1.0} | Internal implementation package not meant for direct consumption. | Please do not reference directly. Internal implementation package not mea... |
+| runtime.win7-x64.Microsoft.NETCore.Runtime.CoreCLR | {1.0.1} | Internal implementation package not meant for direct consumption. | Please do not reference directly. The .NET Core runtime, called CoreCLR, ... |
+| runtime.win7-x86.Microsoft.NETCore.Runtime.CoreCLR | {1.0.1} | Internal implementation package not meant for direct consumption. | Please do not reference directly. The .NET Core runtime, called CoreCLR, ... |
+| runtime.win8-arm.Microsoft.NETCore.Runtime.CoreCLR | {1.0.1} | Internal implementation package not meant for direct consumption. | Please do not reference directly. \r\n The .NET Core runtime, called CoreCLR, ...
+| System.AppContext | {4.0.0} | Provides the System.AppContext class, which allows access to the BaseDirectory property and other application specific data.... | 
