@@ -1,4 +1,6 @@
-Trifolia uses the Web.config file for configuration. Almost all configurable values are stored in the <appSettings> section of the Web.config, and can be overridden for custom/multiple environments/installations using a file called appSettings.user.config. The existance of the appSettings.user.config file overrides any values in the <appSettings> section of the Web.config. Here is a listing of the <appSettings> configuration values, and a short description of what they are intended for:
+Trifolia uses the Web.config file for configuration. Almost all configurable values are stored in the <appSettings> section of the Web.config, and can be overridden for custom/multiple environments/installations using a file called appSettings.user.config. The existance of the appSettings.user.config file overrides any values in the <appSettings> section of the Web.config. 
+
+## Web.config appSettings config parameters
 
 | Config Param | Description |
 |:------------ |:----------- |
@@ -33,3 +35,17 @@ Trifolia uses the Web.config file for configuration. Almost all configurable val
 | OAuth2UserInfoEndpoint | An openid compliant userinfo endpoint that responds with information about the logged-in user. |
 | OAuth2ClientIdentifier | The OAuth2 client identitifer for the Trifolia application. |
 | OAuth2ClientSecret | The OAuth2 client secret for the Trifolia application. |
+
+## Support request configuration
+Three different options are available for capturing support requests in Trifolia:
+
+### JIRA Integration
+JIRA can be integrated with Trifolia using the DefaultJira* config properties (listed above). When JIRA is integrated with Trifolia, any support requests will be automatically created as JIRA tickets in the configured project.
+
+If the email address of the user logged into Trifolia exists in JIRA, then the reporter of the issue in JIRA will be set to that user. If no user exists with a matching URL, then the Name and Email of the logged-in user in Trifolia will be recorded in the description of the issue submitted to JIRA.
+
+### Email 
+When a support request is submitted it is sent to the configured SupportRequestEmail email address. The name and email of the logged-in user in Trifolia is always recorded in the body of the email sent to the SupportRequestEmail address.
+
+### External website
+When JIRA is not enabled and no SupportRequestEmail is configured, the support request system falls back to redirecting to the RedirectURL configured.
