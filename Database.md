@@ -1,7 +1,9 @@
 Updating the database (adding/removing columns) is a matter of running “Update-Database” from the VS Package Manager console, targeting the Trifolia.DB project (screenshot below). Alternatively, you can use migrate.exe that is packaged with EntityFramework to execute the migrations.
 
 General Documentation: https://msdn.microsoft.com/en-us/library/jj591621(v=vs.113).aspx
+
 Update-Database documentation: https://coding.abel.nu/2012/03/ef-migrations-command-reference/
+
 migrate.exe documentation: https://msdn.microsoft.com/en-us/library/jj618307(v=vs.113).aspx
 
 ## To make basic changes to the database (existing objects/tables)
