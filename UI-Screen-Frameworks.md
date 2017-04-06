@@ -2,6 +2,6 @@ A mix of technologies are currently used for the UI in Trifolia. This wiki page 
 
 | Screen | Technology(ies) |
 | ------ | --------------- |
-| Browse Terminology | Angular.JS |
+| Browse Terminology<br>&nbsp;&nbsp;&nbsp;Edit Value Set<br>&nbsp;&nbsp;&nbsp;Remove Value Set<br>&nbsp;&nbsp;&nbsp;Edit Code System | Angular.JS |
 | Web-Based IG | Angular.JS |
 | **All other screens** | **Knockout.JS** |
